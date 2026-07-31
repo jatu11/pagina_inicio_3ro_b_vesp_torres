@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Parfum - Extractos de Perfumes Exclusivos</title>
+  <!-- FontAwesome para íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Archivo de Estilos CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="contact-info">
+      <span>Contáctenos: +593 99 999 9999</span>
+      <span>ventas@maisonparfum.com</span>
+    </div>
+    <div>
+      <select id="language-select">
+        <option value="es">Español</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-spa"></i>
+      <span>MAISON PARFUM</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#marcas">MARCAS</a></li>
+        <li><a href="#exhibicion">DESTACADOS</a></li>
+        <li><a href="#videos-fragancias">VIDEOS Y NOTAS</a></li>
+        <li><a href="#bienvenida">NOSOTROS</a></li>
+        <li><a href="#colecciones">COLECCIONES</a></li>
+        <li><a href="#contacto">CONTÁCTENOS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="inicio">
+    <h1>PASIÓN POR EL ARTE OLFATIVO</h1>
+    <a href="#selector-bar" class="scroll-down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- BARRA DE BÚSQUEDA Y SELECCIÓN DE PERFUMES -->
+  <div class="selector-bar-container" id="selector-bar">
+    <form class="selector-bar" id="perfume-form">
+      <div class="selector-item">
+        <label for="familia">FAMILIA OLFATIVA</label>
+        <select id="familia">
+          <option value="Amaderada / Oriental">Amaderada / Oriental</option>
+          <option value="Floral / Cítrica">Floral / Cítrica</option>
+          <option value="Gourmand / Dulce">Gourmand / Dulce</option>
+        </select>
+      </div>
+
+      <div class="selector-item">
+        <label for="concentracion">CONCENTRACIÓN</label>
+        <select id="concentracion">
+          <option value="Extracto Puro (Parfum)">Extracto Puro (Parfum)</option>
+          <option value="Eau de Parfum">Eau de Parfum</option>
+          <option value="Elixir de Parfum">Elixir de Parfum</option>
+        </select>
+      </div>
+
+      <div class="selector-item">
+        <label for="tamano">TAMAÑO (ML)</label>
+        <select id="tamano">
+          <option value="50" data-price="45">50 ml ($45)</option>
+          <option value="100" data-price="75">100 ml ($75)</option>
+          <option value="15" data-price="20">Muestra 15 ml ($20)</option>
+        </select>
+      </div>
+
+      <div class="selector-item">
+        <label for="cantidad">CANTIDAD</label>
+        <input type="number" id="cantidad" value="1" min="1" max="10">
+      </div>
+
+      <button type="submit" class="btn-reservar">COMPRAR AHORA</button>
+      <button type="button" class="btn-checkin" id="btn-catalogo">CATÁLOGO</button>
+    </form>
+  </div>
+
+  <!-- SECCIÓN DE MARCAS DE DESIGNER -->
+  <section class="brands-section" id="marcas">
+    <div class="section-header">
+      <h2>NUESTRAS MARCAS EXCLUSIVAS</h2>
+      <p>Trabajamos con las casas de perfumería más prestigiosas del mundo</p>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card">
+        <h3>Yves Saint Laurent</h3>
+        <p>Sus aromas buscan ser intensos, modernos y audaces.</p>
+      </div>
+      <div class="brand-card">
+        <h3>Giorgio Armani</h3>
+        <p>Ofrece opciones frescas y sofisticadas de larga duración.</p>
+      </div>
+      <div class="brand-card">
+        <h3>Versace</h3>
+        <p>Conocida por perfumes fuertes y llamativos como Eros.</p>
+      </div>
+      <div class="brand-card">
+        <h3>Chanel</h3>
+        <p>Famosa por su elegancia y por crear el clásico perfume N°5.</p>
+      </div>
+      <div class="brand-card">
+        <h3>Dior</h3>
+        <p>Muy conocida por fragancias exitosas como J'adore y Sauvage.</p>
+      </div>
+      <div class="brand-card">
+        <h3>Carolina Herrera</h3>
+        <p>Destaca por aromas elegantes y modernos para hombres y mujeres.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXHIBICIÓN SECUENCIAL (CADA 2 SEGUNDOS) -->
+  <section class="slideshow-section" id="exhibicion">
+    <div class="section-header light">
+      <h2>EXHIBICIÓN SECUENCIAL DE FRAGANCIAS</h2>
+      <p>Rotación interactiva de nuestros extractos insignia</p>
+    </div>
+
+    <div class="slideshow-container">
+      
+      <div class="slide active">
+        <div class="slide-content">
+          <div class="slide-badge">CHANEL</div>
+          <h3>Chanel N°5 Extract</h3>
+          <p>El clásico indiscutible de la elegancia. Una sinfonía aldehídica y floral con una fijación sofisticada e insuperable.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80" alt="Chanel N5">
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="slide-badge">DIOR</div>
+          <h3>Dior Sauvage & J'adore Elixir</h3>
+          <p>La combinación perfecta entre la frescura desértica y la sofisticación floral más aclamada del mundo.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Dior Sauvage">
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="slide-badge">VERSACE</div>
+          <h3>Versace Eros Parfum</h3>
+          <p>Un acorde fuerte y llamativo dominado por la menta, la manzana verde y la calidez del haba tonka.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80" alt="Versace Eros">
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="slide-badge">YVES SAINT LAURENT</div>
+          <h3>YSL Black Opium & Y</h3>
+          <p>Aromas intensos, modernos y audaces con notas de café negro, flor de azahar y maderas nobles.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1583445013765-46c20c4a6772?auto=format&fit=crop&w=800&q=80" alt="YSL Black Opium">
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="slide-badge">GIORGIO ARMANI</div>
+          <h3>Acqua Di Giò Profondo</h3>
+          <p>Una estela marina fresca y profundamente sofisticada, ideal para el uso diario de larga duración.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80" alt="Armani Acqua">
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-content">
+          <div class="slide-badge">CAROLINA HERRERA</div>
+          <h3>Good Girl & Bad Boy Elixir</h3>
+          <p>Perfumes vibrantes, modernos y altamente elegantes contenidos en frascos que rompen esquemas.</p>
+          <a href="#selector-bar" class="btn-gold-outline">SOLICITAR MUESTRA</a>
+        </div>
+        <div class="slide-image">
+          <img src="https://images.unsplash.com/photo-1512290900673-7002004117b8?auto=format&fit=crop&w=800&q=80" alt="Carolina Herrera">
+        </div>
+      </div>
+
+      <!-- Indicadores circulares -->
+      <div class="slide-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUEVA SECCIÓN: VIDEOS CON DESCRIPCIÓN DE FRAGANCIAS -->
+  <section class="video-section" id="videos-fragancias">
+    <div class="section-header">
+      <h2>GALERÍA DE VIDEOS & NOTAS OLFATIVAS</h2>
+      <p>Descubre la experiencia visual y los acordes aromáticos de cada fragancia</p>
+    </div>
+
+    <div class="video-list">
+      
+      <!-- Video 1: Chanel -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/A4HjI9sSBy0" title="Chanel N5 Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">CHANEL</span>
+          <h3>Chanel N°5 Extracto</h3>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Aldehídos, Neroli, Ylang-Ylang y Bergamota.</li>
+            <li><strong>Corazón:</strong> Jazmín de Grasse, Rosa de Mayo y Lirio de los Valles.</li>
+            <li><strong>Fondo:</strong> Sándalo de Mysore, Vetiver, Vainilla y Ámbar cálido.</li>
+          </ul>
+          <p class="scent-summary">Una estela atemporal de elegancia pura con acentos florales enriquecidos.</p>
+        </div>
+      </div>
+
+      <!-- Video 2: Dior -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/L4M_q8YIqY0" title="Dior Sauvage Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">DIOR</span>
+          <h3>Sauvage & J'adore Parfum</h3>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Bergamota de Reggio di Calabria y Pimienta de Sichuan.</li>
+            <li><strong>Corazón:</strong> Lavanda, Elemi, Pimienta Rosa y Vetiver.</li>
+            <li><strong>Fondo:</strong> Ambroxan, Cedro y Absoluto de Vainilla de Papúa.</li>
+          </ul>
+          <p class="scent-summary">Frescura intensa, terrosa y especiada con un fondo profundamente magnético.</p>
+        </div>
+      </div>
+
+      <!-- Video 3: Versace -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/Jm4j1K-kXAc" title="Versace Eros Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">VERSACE</span>
+          <h3>Versace Eros Parfum</h3>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Menta fresca, Manzana Verde y Limón Italiano.</li>
+            <li><strong>Corazón:</strong> Haba Tonka, Ambrican y Flor de Geranio.</li>
+            <li><strong>Fondo:</strong> Vainilla de Madagascar, Cedro de Atlas y Musgo de Roble.</li>
+          </ul>
+          <p class="scent-summary">Un aroma vibrante, dulce-amaderado y apasionado de máxima presencia.</p>
+        </div>
+      </div>
+
+      <!-- Video 4: YSL -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/3LqFvS3eU_Y" title="YSL Black Opium Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">YVES SAINT LAURENT</span>
+          <h3>Black Opium & Y Parfum</h3>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Café Negro concentrado, Pimienta Rosa y Pera.</li>
+            <li><strong>Corazón:</strong> Flor de Azahar, Jazmín y Salvia Aromática.</li>
+            <li><strong>Fondo:</strong> Vainilla Gourmand, Pachulí y Maderas Oscuras.</li>
+          </ul>
+          <p class="scent-summary">Carácter audaz, adictivo y nocturno lleno de contraste sensual.</p>
+        </div>
+      </div>
+
+      <!-- Video 5: Armani -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/5D8_vL-sB0M" title="Armani Acqua Di Gio Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">GIORGIO ARMANI</span>
+          <h3>Acqua Di Giò Profondo</h3>
+          <p class="scent-summary">Una oda a la brisa marina y al océano profundo.</p>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Notas Marinas, Aquozone y Mandarina Verde.</li>
+            <li><strong>Corazón:</strong> Romero, Lavanda, Ciprés y Mente Marroquí.</li>
+            <li><strong>Fondo:</strong> Ámbar Mineral, Pachulí y Almizcle Limpio.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Video 6: Carolina Herrera -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/R5-m0G5M3Yg" title="Carolina Herrera Good Girl Video" allowfullscreen></iframe>
+        </div>
+        <div class="video-description">
+          <span class="video-brand">CAROLINA HERRERA</span>
+          <h3>Good Girl & Bad Boy Elixir</h3>
+          <ul class="scent-notes">
+            <li><strong>Salida:</strong> Almendra Dulce, Café y Bergamota Cítrica.</li>
+            <li><strong>Corazón:</strong> Tuberosa Blanca, Jazmín Sambac y Orquídea.</li>
+            <li><strong>Fondo:</strong> Cacao Tostado, Haba Tonka, Sándalo y Vainilla.</li>
+          </ul>
+          <p class="scent-summary">Sofisticada dualidad entre dulzura cautivadora y fuerza elegante.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN BIENVENIDA -->
+  <section class="welcome-section" id="bienvenida">
+    <div class="welcome-text">
+      <h2>Bienvenidos a nuestra Casa de Perfumería</h2>
+      <p>
+        En Maison Parfum creamos extractos de perfumes de alta concentración diseñados para cautivar los sentidos. Combinamos esencias puras y procesos artesanales de maceración para garantizar una fijación prolongada y una estela inolvidable. Explore nuestras colecciones exclusivas creadas para cada personalidad.
+      </p>
+      <a href="#colecciones" class="btn-gold-outline">DESCUBRE LA COLECCIÓN</a>
+    </div>
+    <div class="welcome-image"></div>
+  </section>
+
+  <!-- SECCIÓN DE TARJETAS CON MARCO DORADO -->
+  <section class="cards-section" id="colecciones">
+    <div class="cards-grid">
+      
+      <div class="card-item">
+        <div class="card-frame">
+          <h3>EXTRACTOS DE AUTOR</h3>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Extractos de Autor">
+      </div>
+
+      <div class="card-item">
+        <div class="card-frame">
+          <h3>PERSONALIZACIÓN</h3>
+        </div>
+        <img src="https://images.unsplash.com/photo-1583445013765-46c20c4a6772?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Personalización">
+      </div>
+
+      <div class="card-item">
+        <div class="card-frame">
+          <h3>SETS Y REGALOS</h3>
+        </div>
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80" class="card-img" alt="Sets de Regalo">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN ALTERNADA 1: CALIDAD DE ESENCIAS -->
+  <section class="showcase-section" id="calidad">
+    <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80" class="showcase-img" alt="Esencias">
+    <div class="showcase-content">
+      <h2>FIJACIÓN Y ALTA CONCENTRACIÓN</h2>
+      <p>
+        Nuestras fórmulas contienen más del 30% de concentración en aceites esenciales puros, garantizando una evolución olfativa rica y duradera que permanece en la piel a lo largo del día sin necesidad de reaplicación.
+      </p>
+      <a href="#contacto" class="btn-dark-round">CONOCER MÁS</a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN ALTERNADA 2: NOTAS OLFATIVAS -->
+  <section class="showcase-section reverse">
+    <img src="https://images.unsplash.com/photo-1512290900673-7002004117b8?auto=format&fit=crop&w=800&q=80" class="showcase-img" alt="Notas olfativas">
+    <div class="showcase-content">
+      <h2>NOTAS LOCALES E INTERNACIONALES</h2>
+      <p>
+        Importamos materias primas de Grasse, Francia, e integramos extractos botánicos locales de primera calidad para lograr acordes únicos. Encuentre notas de vainilla negra, ámbar refinado, oud oriental y flores blancas de alta distinción.
+      </p>
+      <a href="#colecciones" class="btn-dark-round">VER CATÁLOGO</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h3>UNA EXPERIENCIA OLFATIVA EXCLUSIVA</h3>
+        <p>
+          Maison Parfum cuenta con colecciones privadas, extractos personalizados y sets especiales. Lo invitamos a sumergirse en la alta perfumería artesanal y descubrir la fragancia ideal para su piel.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="weather-widget">
+          <i class="fa-solid fa-droplet"></i>
+          <div>
+            <strong>100% PURO</strong><br>
+            <small>Extracto Premium</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col newsletter-box">
+        <h3>SUSCRÍBETE A NOVEDADES</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Su correo electrónico" required>
+          <button type="submit" class="btn-gold">REGÍSTRATE</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h3>CONTÁCTENOS</h3>
+        <p style="color: #b0bec5; font-size: 13px;">
+          <strong>Maison Parfum Boutique</strong><br>
+          Av. Principal 123 y Calle Vértice<br>
+          Guayaquil - Ecuador
+        </p>
+      </div>
+
+      <div>
+        <h3>SHOWROOM</h3>
+        <p style="color: #b0bec5; font-size: 13px;">
+          Atención personalizada previa cita.<br>
+          Co-working y boutique olfativa.
+        </p>
+      </div>
+
+      <div>
+        <h3>ENLACES ÚTILES</h3>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#marcas">Marcas</a></li>
+          <li><a href="#colecciones">Colecciones</a></li>
+          <li><a href="#">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>SÍGUENOS</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTONES FLOTANTES -->
+  <a href="https://wa.me/593999999999" target="_blank" class="floating-whatsapp" title="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <button class="floating-chat" id="floating-chat" title="Asistente Virtual">
+    <i class="fa-solid fa-comment-dots"></i>
+    <span class="chat-badge" id="chat-badge">1</span>
+  </button>
+
+  <!-- MODAL DE CHAT INTERACTIVO -->
+  <div class="chat-modal" id="chat-modal">
+    <div class="chat-header">
+      <span>Asistente Maison Parfum</span>
+      <button id="close-chat">&times;</button>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <div class="chat-message bot">
+        ¡Hola! 👋 ¿Deseas consultar sobre las fragancias y notas olfativas de Chanel, Dior, YSL o Versace?
+      </div>
+    </div>
+    <div class="chat-footer">
+      <input type="text" id="chat-input" placeholder="Escribe tu mensaje...">
+      <button id="send-chat"><i class="fa-solid fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
